@@ -1,0 +1,276 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>estate.com</title>
+
+    <link rel="stylesheet" href="project.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            estate<span>.com</span>
+        </div>
+
+        <div class="menu-btn" id="menu-btn">
+            ☰
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#properties">Properties</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+
+    </nav>
+
+    <header class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                Luxury Real Estate
+            </span>
+
+            <h1>
+                Find Your Perfect
+                <br>
+                <span>Luxury Home</span>
+            </h1>
+
+            <p>
+                Explore modern villas, apartments, and premium properties
+                in some of the best locations around the world.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#properties" class="btn-primary">
+                    Explore Properties
+                </a>
+
+                <a href="#services" class="btn-secondary">
+                    View Services
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <section class="services" id="services">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Our Services
+            </h2>
+
+            <p class="section-subtitle">
+                Quality real estate services for every client
+            </p>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+
+                    <div class="icon">🏠</div>
+
+                    <h3>Property Advice</h3>
+
+                    <p>
+                        Helping clients choose the right property
+                        based on their needs and budget.
+                    </p>
+
+                </div>
+
+                <div class="service-card">
+
+                    <div class="icon">💳</div>
+
+                    <h3>Easy Payment Plans</h3>
+
+                    <p>
+                        Flexible payment options designed to make
+                        property ownership easier.
+                    </p>
+
+                </div>
+
+                <div class="service-card">
+
+                    <div class="icon">📈</div>
+
+                    <h3>Property Management</h3>
+
+                    <p>
+                        Professional management services to maintain
+                        and improve property value.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="properties" id="properties">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Featured Properties
+            </h2>
+
+            <p class="section-subtitle">
+                Explore some of our latest listings
+            </p>
+
+            <div class="filter-buttons">
+
+                <button class="filter-btn active" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter-btn" data-filter="sale">
+                    For Sale
+                </button>
+
+                <button class="filter-btn" data-filter="rent">
+                    For Rent
+                </button>
+
+            </div>
+
+            <div class="properties-grid">
+
+                <div class="property-card sale">
+
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80">
+
+                    <div class="property-info">
+
+                        <h3>Modern Villa</h3>
+
+                        <p class="price">
+                            $1,250,000
+                        </p>
+
+                        <p class="details">
+                            Beverly Hills • 5 Beds • 4 Baths
+                        </p>
+
+                        <a href="#contact" class="tour-btn">
+                            Schedule a Tour
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="property-card rent">
+
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80">
+
+                    <div class="property-info">
+
+                        <h3>Luxury Apartment</h3>
+
+                        <p class="price">
+                            $4,500 / month
+                        </p>
+
+                        <p class="details">
+                            Manhattan • 3 Beds • 2 Baths
+                        </p>
+
+                        <a href="#contact" class="tour-btn">
+                            Schedule a Tour
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="property-card sale">
+
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80">
+
+                    <div class="property-info">
+
+                        <h3>Family House</h3>
+
+                        <p class="price">
+                            $890,000
+                        </p>
+
+                        <p class="details">
+                            Miami • 4 Beds • 3 Baths
+                        </p>
+
+                        <a href="#contact" class="tour-btn">
+                            Schedule a Tour
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="contact" id="contact">
+
+        <div class="contact-box">
+
+            <h2>
+                Contact Us
+            </h2>
+
+            <p>
+                Leave your information and we will contact you soon.
+            </p>
+
+            <form id="contact-form">
+
+                <input type="text" placeholder="Your Name" required>
+
+                <input type="email" placeholder="Your Email" required>
+
+                <input type="text" placeholder="phone number" required>
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>
+            © 2026 estate.com - All Rights Reserved
+        </p>
+
+    </footer>
+
+    <script src="project.js"></script>
+
+</body>
+</html>
+```
